@@ -1,6 +1,6 @@
 # Hunter: The Reckoning Rebirth
 
-**Windows x64 · Private RC2 · 1–4 players · Local co-op**
+**Windows x64 · RC2 prerelease · 1–4 players · Local co-op**
 
 Rebirth turns a clean US Xbox copy of *Hunter: The Reckoning* into a Windows game on your own PC. Fight through Ashcroft with friends on one screen, fill empty seats with AI hunters, or mix the two. The launcher leaves your original disc image unchanged.
 
@@ -10,7 +10,7 @@ Rebirth turns a clean US Xbox copy of *Hunter: The Reckoning* into a Windows gam
 
 ## Install
 
-1. Download **Hunter-Rebirth-RC2-Windows-x64.zip** from the RC2 release. GitHub’s automatic source archives contain the documentation only.
+1. Download **Hunter-Rebirth-RC2-Windows-x64.zip** from the RC2 release. GitHub's automatic archives contain only the repository documentation and screenshots.
 2. Extract the outer ZIP into a local folder. Leave **Builder.zip** compressed beside **Hunter-Rebirth.exe**, **Licenses** and **Rebirth-Guide.txt**.
 3. Run **Hunter-Rebirth.exe**. Select **Choose disc image** for an uncompressed ISO or XISO. For an extracted disc, choose the folder containing `default.xbe`, `scratchimg.bin` and `Media`.
 4. Keep the source connected while the launcher verifies the files, translates the game, generates the HD packs, applies the patches and compiles the Windows executable. Allow several minutes for the first build.
@@ -18,7 +18,7 @@ Rebirth turns a clean US Xbox copy of *Hunter: The Reckoning* into a Windows gam
 
 **Requirements** — Windows 10 or 11 x64, a Direct3D 11 GPU, .NET Framework 4.8, the Visual C++ x64 runtime and 12 GB free on the Windows profile drive. Install Microsoft Visual Studio Build Tools with **Desktop development with C++**, MSVC x64 and a Windows 10 or 11 SDK. The builder includes Python and FFmpeg.
 
-Use an unmodified **US original Xbox** copy of *Hunter: The Reckoning*. Other regions and *Redeemer* are unsupported. The release includes modified runtime source and build scripts. Keep this candidate private. The original game, the compiled game and external DLSS 5, ReShade and RenoDX components are excluded.
+Use an unmodified **US original Xbox** copy of *Hunter: The Reckoning*. Other regions and *Redeemer* are unsupported. The release includes modified runtime source and build scripts. The original test build still displays the label **Private RC2**. This is the same build, now available for public testing. The original game, the compiled game and external DLSS 5, ReShade and RenoDX components are excluded.
 
 ## What changed in Rebirth
 
@@ -73,3 +73,11 @@ RC2 was built from a test XISO in a fresh Windows profile directory. All 1,553 i
 Use **Verify files** to check an installation and **Open player folder** for saves, settings, logs and reports. The portable tester build shares this player profile. Setup failures are logged in `%LOCALAPPDATA%\Hunter Rebirth\RC2\build.log`. For visual bugs, include the map, nearest landmark, graphics settings and a screenshot. Check logs for personal paths before sharing them.
 
 Built by **Slingblade1170** using DirectXbox. Third-party notices are in the download’s **Licenses** folder.
+
+## Runtime source and credits
+
+The [RC2 release](https://github.com/slingblade1170/Hunter-Rebirth/releases/tag/rc2) includes **Hunter-Rebirth-RC2-Runtime-Source.zip** for developers. It contains the DirectXbox engine source, build instructions and third-party notices. Rebirth-specific runtime changes and build scripts are in the Windows download's `Builder.zip`. DirectXbox is distributed under GPL-3.0, with individual third-party components under their own licenses.
+
+The builder uses Gyan's FFmpeg 9.0.2 full Windows build for local texture processing. [FFmpeg source at the build's recorded revision](https://github.com/FFmpeg/FFmpeg/tree/946fcce07b) and [Gyan's build information](https://www.gyan.dev/ffmpeg/builds/) are available separately. See `FFmpeg-build-info.txt` in the runtime source archive for configuration details.
+
+This is an unofficial fan project. Keep your disc image, installed game files, saves and personal logs out of this repository.

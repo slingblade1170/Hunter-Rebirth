@@ -1,7 +1,7 @@
 HUNTER: THE RECKONING REBIRTH
-Windows x64  |  Private release candidate 2  |  Slingblade1170
+Windows x64  |  Release candidate 2  |  Slingblade1170
 
-Keep this build private. Builder.zip includes modified runtime source,
+Public test release. Builder.zip includes modified runtime source,
 build scripts and game-specific metadata. Keep the finished installation
 on the PC where it was built. The launcher creates a Windows game from
 your disc data. Your original image stays unchanged.
@@ -146,7 +146,7 @@ The launcher uses the same profile location as the portable tester build.
 Saves, preferences, outfits, bindings, logs and reports live here. The
 installed game data is separate, under %LOCALAPPDATA%\Hunter Rebirth\RC2.
 
-Verify files checks the installed game and the private package. If game
+Verify files checks the installed game and the RC2 package. If game
 data fails verification, select the original source again. The launcher
 activates the replacement only after it passes verification. Allow an
 additional 12 GB for a repair. Previous installations stay on disk.
