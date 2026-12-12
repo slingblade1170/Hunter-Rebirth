@@ -8,6 +8,27 @@ Rebirth turns a clean US Xbox copy of *Hunter: The Reckoning* into a Windows gam
 
 ![Rebirth launcher showing the disc image and game folder options](Launcher.png)
 
+## System requirements
+
+**RC3 hardware estimates** · We haven't benchmarked these configurations yet. Resolution and frame rate are targets for the standard release without external DLSS 5 mods.
+
+| Component | Estimated minimum | Recommended | Recommended for 4K |
+| --- | --- | --- | --- |
+| Display target | 720p–1080p | 1080p–1440p at 60 FPS | 2160p (4K) |
+| Windows | 10 x64 | 11 x64 | 11 x64 |
+| Intel CPU | Core i5-6500 | Core i5-10400 | Core i5-12400 |
+| AMD CPU | Ryzen 3 1200 | Ryzen 5 3600 | Ryzen 5 5600 |
+| RAM | 8 GB | 16 GB | 16 GB |
+| NVIDIA GPU | GTX 1050 Ti | GTX 1660 Super | RTX 3060 |
+| AMD GPU | RX 570 | RX 5600 XT | RX 6600 XT |
+| VRAM | 4 GB | 6 GB | — |
+| Free space | 12 GB | 20 GB on SSD | 20 GB on SSD |
+
+For each target, choose either CPU and either GPU.
+
+- **To play**, use Windows 10 or 11 x64 with a Direct3D 11 GPU, .NET Framework 4.8 and the Visual C++ x64 Redistributable.
+- **To build or repair**, allow at least 12 GB free on the launcher drive. Install Microsoft Visual Studio Build Tools with **Desktop development with C++**, MSVC x64 and a Windows 10 or 11 SDK. The builder includes Python and FFmpeg.
+
 ## Install
 
 1. Download **Hunter-Rebirth-RC3-Portable-Windows-x64.zip** from the RC3 release. GitHub's automatic archives contain only the repository documentation and screenshots.
@@ -15,8 +36,6 @@ Rebirth turns a clean US Xbox copy of *Hunter: The Reckoning* into a Windows gam
 3. Run **Hunter-Rebirth.exe**. Select **Choose disc image** for an uncompressed ISO or XISO. For an extracted disc, choose the folder containing `default.xbe`, `scratchimg.bin` and `Media`.
 4. Keep the source connected while the launcher verifies the files, translates the game, generates the HD packs, applies the patches and compiles the Windows executable. Allow several minutes for the first build.
 5. Click **Play Rebirth**. On future launches, use the same launcher. The disc image can be disconnected after setup.
-
-**Requirements** — Windows 10 or 11 x64, a Direct3D 11 GPU, .NET Framework 4.8, the Visual C++ x64 runtime and 12 GB free on the drive that holds Rebirth. To build or repair, install Microsoft Visual Studio Build Tools with **Desktop development with C++**, MSVC x64 and a Windows 10 or 11 SDK. The builder includes Python and FFmpeg.
 
 Use an unmodified **US original Xbox** copy of *Hunter: The Reckoning*. Other regions and *Redeemer* are unsupported. The release includes modified runtime source and build scripts. The original game, the compiled game and external DLSS 5, ReShade and RenoDX components are excluded.
 
