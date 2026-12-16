@@ -1,7 +1,7 @@
 HUNTER: THE RECKONING REBIRTH
-Windows x64  |  Portable RC3  |  Slingblade1170
+Windows x64  |  Direct Play 3.5  |  Slingblade1170
 
-RC3 keeps the installed game and your player profile beside the launcher.
+3.5 keeps the installed game and your player profile beside the launcher.
 Your original Xbox disc image stays unchanged.
 
 BEFORE YOU START
@@ -18,7 +18,7 @@ BEFORE YOU START
 
 FIRST LAUNCH
 
-1. Extract Hunter-Rebirth-RC3-Portable-Windows-x64.zip to its own folder.
+1. Extract Hunter-Rebirth-3.5-Portable-Windows-x64.zip to its own folder.
    Leave Builder.zip compressed beside Hunter-Rebirth.exe, Licenses and
    this guide. Run Hunter-Rebirth.exe from the extracted folder.
 
@@ -57,12 +57,19 @@ until both the game and launcher have closed.
 Back up Player before replacing files. Never send your populated Runtime
 or Player folder to testers. Share the clean release ZIP instead.
 
+BRINGING OVER RC3 SAVES
+
+Build 3.5 in a fresh folder using your original disc. Close both launchers.
+Back up the old Player folder and copy it beside the new launcher before
+the first play. Keep the old Runtime separate. Back up any destination
+profile first. Profiles cannot be merged automatically.
+
 BRINGING OVER RC2 SAVES
 
-RC3 leaves existing RC2 installations and profiles alone. Build RC3 from
+3.5 leaves existing RC2 installations and profiles alone. Build 3.5 from
 your clean disc in a new folder. Before your first play, close both
 launchers and copy the contents of the following RC2 folder into Player
-beside the RC3 launcher. Make the Player folder if it does not exist.
+beside the 3.5 launcher. Make the Player folder if it does not exist.
 
   %LOCALAPPDATA%\Hunter Rebirth\local-player
 
@@ -72,11 +79,102 @@ checked your saves. If Player already has progress, back it up first
 and keep the two profiles separate. There is no automatic save merge.
 
 
-PLAYING TOGETHER
+PLAY WITH FRIENDS
 
-Up to four hunters share one screen. Enable AI teammates to fill free
-seats. Local players can take control of those hunters. For remote couch
-play, use a separate streaming tool that forwards gamepad input.
+Each PC needs its own working 3.5 installation. The host runs one game,
+streams the picture and audio to guests, and receives their controls.
+Everyone sees the same enemies, camera and cutscenes. The host picks the
+save, handles story prompts and keeps the campaign progress. Online play
+supports one player per PC, up to four hunters. There is no dedicated
+server, public lobby directory or separate streaming app.
+
+For solo or couch co-op, use the normal main menu. For a network game, open
+Co-op at the main menu with F1, Y on Xbox or Triangle on PlayStation.
+
+HOST OVER THE INTERNET
+
+1. Pick Host over internet > Automatic setup. Give the router a few
+   seconds. The game asks ipify for your public IPv4 address and tries to
+   open a temporary UDP port via UPnP or NAT-PMP.
+2. Select Copy internet invite and send the complete HR4/ invite privately
+   to your friends. It contains your address, port and party key. Keep it
+   out of streams, screenshots, logs and bug reports.
+3. Stay in the party screen until everyone has joined and selected Ready
+   up. Starting early locks out new guests.
+
+JOIN OVER THE INTERNET
+
+1. Copy the complete invitation, then choose Co-op > Paste invite. Select
+   Ready up.
+2. The host selects Start session, then New Game, Continue or Quick Resume.
+   Guests watch while the host handles the menus.
+3. At character selection, press A, Cross or Use (default E) to join and
+   confirm your hunter. Use the same host next time to continue the
+   campaign.
+
+PLAY ON A HOME NETWORK
+
+On a trusted network, the host chooses Host a home game. Guests choose Find
+a home game and select the host. If discovery fails, try Copy LAN invite
+and Paste invite. Ready up and start just as above. LAN play needs no
+internet lookup or router forwarding. Avoid isolated guest Wi-Fi.
+
+CONNECTION AND PICTURE QUALITY
+
+- Connection closed - Make sure the host is still in the lobby. Ask for a
+   new invite if they reopened the party. The host can run Host over
+   internet > Check connection without requesting a port mapping. Only a
+   successful remote join confirms reachability.
+- Check forwarding - Allow the built game through Windows Firewall on the
+   appropriate network. If automatic setup fails, the host can manually
+   forward UDP 37240 to the host PC, copy their public IPv4 and select Use
+   copied public IPv4. Keep the firewall enabled. If the ISP uses carrier-
+   grade NAT or the house has two routers, try hosting from a different
+   connection with reachable public IPv4. There is no relay fallback.
+- Choppy stream - Before hosting, try Stream settings > 720p, Auto H.264
+   and Adaptive bitrate. Ethernet helps. The host can also choose 1080p or
+   1440p. Classic JPEG uses more bandwidth. Press F3 for network stats. The
+   host's upload is shared across guests.
+- Disconnected - Leave the game open for automatic recovery. A dropped seat
+   is reserved for two minutes and AI can cover it. If the guest game
+   crashed, relaunch on the same PC and Windows profile and paste the same
+   invite before the timeout. Leaving deliberately releases the seat.
+- Finished playing - Guests can leave with F1 or Start + Back. The host
+   returns to the main menu and selects F1 > Close party. The game asks the
+   router to remove temporary mappings. Remove any manual forwarding
+   yourself when you no longer need it.
+
+
+CHANGELOG SINCE RC3
+
+- Direct Play adds built-in LAN discovery and private internet invites. One
+   host runs the campaign and shares video and audio. Guests send controls.
+   Couch co-op and solo play still work offline.
+- Connection tools add automatic IPv4 lookup and temporary router
+   forwarding, a manual option, diagnostics, two-minute seat recovery,
+   adaptive H.264 and F3 network stats.
+- Regroup calls living AI teammates to your hunter. Tap V or click the left
+   stick. A call briefly interrupts rescues. Teammates react faster,
+   protect nearby players and switch targets when blocked.
+- Respawn fixes let a returning hunter regroup before everyone is back.
+   Connected guests keep their seats while down. AI rescuers avoid picking
+   up dropped equipment, and equipment checks prevent a returning hunter
+   from using another hunter's gear.
+- Minimum 3 lives is on by default under PC Settings. Loading a save or
+   starting a level raises the shared pool to three if needed. Earned lives
+   above three stay intact. Deaths still cost lives. Switch it off for the
+   original rules at the next load or level start. The host controls this
+   setting.
+- Ultrawide and camera add automatic aspect detection up to 32:9, manual
+   aspect options and Original, Wide (+8%, default) and Far (+14%) camera
+   views. Guest streams stay 16:9. Texture cache moved to Graphics / FPS.
+- Subtitles and menus retime the opening narration and campaign dialogue
+   cues across nine campaign files. Quit Game now exits to desktop from the
+   main menu. The launcher's Online & controls button opens the updated
+   guide.
+
+
+LOCAL PLAY AND CONTROLS
 
 For keyboard and mouse on Player 1 and a controller on Player 2, go to
 PC Settings > Controls / Weapon wheel > Remap keyboard / mouse. Press
@@ -104,6 +202,9 @@ Default keyboard and mouse controls
   Weapon and Edge wheel         Hold G, tap arrows, release G
   Start or pause / back         Enter / Tab
   Wardrobe at character select  F2
+  Co-op at main menu            F1 / Y / Triangle
+  Regroup living AI             V / left-stick click
+  Network stats                 F3 during a session
   Save recent AI activity       F8 during gameplay
 
 
@@ -111,7 +212,7 @@ WHAT CHANGED IN REBIRTH
 
 Local co-op and AI
 
-  - Local-only campaign with the online lobby and overlay removed.
+  - Offline campaign plus private LAN and internet play.
   - Optional AI partners fill out the party, follow the lead hunter's
     route around obstacles, spread out in melee and reposition when
     allies or civilians block a shot.
@@ -183,7 +284,8 @@ with the copy supplied with this version of Hunter-Rebirth.exe.
 For an AI issue, press F8 soon after it happens. The reports folder
 contains up to 12 seconds of AI decisions and positions. For visual
 issues, record the map, nearest landmark, graphics settings and a
-screenshot. Session logs are in Player\logs.
+screenshot. Session logs are in Player\logs. Remove personal paths, addresses and
+invite codes before posting reports.
 
 This candidate uses the base PC renderer. External DLSS, ReShade and
 RenoDX components are separate. The launcher does not install them.
