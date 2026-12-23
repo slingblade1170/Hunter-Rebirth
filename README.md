@@ -1,12 +1,22 @@
 # Hunter: The Reckoning Rebirth
 
-**Windows x64 · Direct Play 3.5 prerelease · 1–4 players · Local, LAN and internet co-op**
+**Windows x64 · Direct Play 4.7 prerelease · 1–4 players · Local, LAN and internet co-op**
 
-[Download the Windows launcher](https://github.com/slingblade1170/Hunter-Rebirth/releases/download/v3.5/Hunter-Rebirth-3.5-Portable-Windows-x64.zip) · [Release notes](https://github.com/slingblade1170/Hunter-Rebirth/releases/tag/v3.5) · [Online setup](#play-with-friends) · [Report a bug](https://github.com/slingblade1170/Hunter-Rebirth/issues)
+[Download the Windows launcher](https://github.com/slingblade1170/Hunter-Rebirth/releases/download/v4.7/Hunter-Rebirth-4.7-Portable-Windows-x64.zip) · [Release notes](https://github.com/slingblade1170/Hunter-Rebirth/releases/tag/v4.7) · [Online setup](#play-with-friends) · [Report a bug](https://github.com/slingblade1170/Hunter-Rebirth/issues)
 
 Rebirth builds *Hunter: The Reckoning* on your Windows PC from your own clean US Xbox disc image or extracted game folder. Take on Ashcroft alone, share a couch, or host a private campaign for friends. Optional AI hunters can fill open seats.
 
-**Already playing RC3?** Use the new launcher to rebuild from your original disc. [Bring your saves across](#portable-saves-and-upgrades) before your first session.
+**Coming from 3.5 or RC3?** Use the new launcher to rebuild from your original disc. [Bring your saves across](#portable-saves-and-upgrades) before your first session.
+
+## What’s new in 4.7
+
+- Increased character capacity in Sewers 3 and six other maps to address invisible enemies and hunters returning as floating weapons.
+- Reattached missing guns in the final boss scenes and corrected Martyr’s paired pistols.
+- Improved guest video recovery after packet loss on LAN and internet sessions.
+
+**Also new since 3.5** — All players can use the shared life pool. AI hunters leave keys for humans, use pickup guns and yield when players move through them. The camera gives the party more room, and the host can mark a rescue point with **F7** and restore with **F12**.
+
+[Read the full changelog](CHANGELOG.md) for all updates since 3.5, including checkpoint limits, character progression, menu upgrades and scenery fixes.
 
 ## System requirements
 
@@ -31,7 +41,7 @@ For each target, choose either CPU and either GPU.
 
 ## Install
 
-1. Download **Hunter-Rebirth-3.5-Portable-Windows-x64.zip** from the 3.5 release. GitHub's automatic archives contain only the repository documentation and screenshots.
+1. Download **Hunter-Rebirth-4.7-Portable-Windows-x64.zip** from the 4.7 release. GitHub's automatic archives contain only the repository documentation and screenshots.
 2. Extract the outer ZIP into a short, writable folder such as D:\Rebirth. Leave **Builder.zip** compressed beside **Hunter-Rebirth.exe**, **Licenses** and **Rebirth-Guide.txt**.
 3. Run **Hunter-Rebirth.exe**. Select **Choose disc image** for an uncompressed ISO or XISO. For an extracted disc, choose the folder containing `default.xbe`, `scratchimg.bin` and `Media`.
 4. Keep the source connected while the launcher verifies the files, translates the game, generates the HD packs, applies the patches and compiles the Windows executable. Allow several minutes for the first build.
@@ -41,7 +51,7 @@ Use an unmodified **US original Xbox** copy of *Hunter: The Reckoning*. Other re
 
 ## Play with friends
 
-**Each PC needs its own working 3.5 installation.** The host runs one game, streams the picture and audio to guests, and receives their controls. Everyone sees the same enemies, camera and cutscenes. The host picks the save, handles story prompts and keeps the campaign progress. Online play supports **one player per PC, up to four hunters**. There is no dedicated server, public lobby directory or separate streaming app.
+**Each PC needs its own working 4.7 installation.** The host runs one game, streams the picture and audio to guests, and receives their controls. Everyone sees the same enemies, camera and cutscenes. The host picks the save, handles story prompts and keeps the campaign progress. Online play supports **one player per PC, up to four hunters**. There is no dedicated server, public lobby directory or separate streaming app.
 
 For solo or couch co-op, use the normal main menu. For a network game, open **Co-op** at the main menu with **F1**, **Y** on Xbox or **Triangle** on PlayStation.
 
@@ -69,25 +79,25 @@ On a trusted network, the host chooses **Host a home game**. Guests choose **Fin
 - **Disconnected** — Leave the game open for automatic recovery. A dropped seat is reserved for two minutes and AI can cover it. If the guest game crashed, relaunch on the same PC and Windows profile and paste the same invite before the timeout. Leaving deliberately releases the seat.
 - **Finished playing** — Guests can leave with **F1** or **Start + Back**. The host returns to the main menu and selects **F1 → Close party**. The game asks the router to remove temporary mappings. Remove any manual forwarding yourself when you no longer need it.
 
-## Changelog since RC3
+## Earlier changes in Direct Play 3.5
 
 - **Direct Play** adds built-in LAN discovery and private internet invites. One host runs the campaign and shares video and audio. Guests send controls. Couch co-op and solo play still work offline.
 - **Connection tools** add automatic IPv4 lookup and temporary router forwarding, a manual option, diagnostics, two-minute seat recovery, adaptive H.264 and F3 network stats.
 - **Regroup** calls living AI teammates to your hunter. Tap **V** or click the **left stick**. A call briefly interrupts rescues. Teammates react faster, protect nearby players and switch targets when blocked.
 - **Respawn fixes** let a returning hunter regroup before everyone is back. Connected guests keep their seats while down. AI rescuers avoid picking up dropped equipment, and equipment checks prevent a returning hunter from using another hunter’s gear.
 - **Minimum 3 lives** is on by default under **PC Settings**. Loading a save or starting a level raises the shared pool to three if needed. Earned lives above three stay intact. Deaths still cost lives. Switch it off for the original rules at the next load or level start. The host controls this setting.
-- **Ultrawide and camera** add automatic aspect detection up to 32:9, manual aspect options and Original, Wide (+8%, default) and Far (+14%) camera views. Guest streams stay 16:9. Texture cache moved to **Graphics / FPS**.
-- **Subtitles and menus** retime the opening narration and campaign dialogue cues across nine campaign files. **Quit Game** now exits to desktop from the main menu. The launcher’s **Online & controls** button opens the updated guide.
+- **Ultrawide and camera** add automatic aspect detection up to 32:9, manual aspect options and Original, Wide (default) and Far camera views. Guest streams stay 16:9. Texture cache moved to **Graphics / FPS**.
+- **Subtitles and menus** retime the opening narration and campaign dialogue cues across nine campaign files. **Quit Game** now exits to desktop from the main menu. The launcher’s **Upgrades & controls** button opens the updated guide.
 
 ## Portable saves and upgrades
 
-**From RC3** — Extract 3.5 into a fresh folder and build from your original disc. Close both launchers. Back up your old **Player** folder, then copy it next to the new launcher before playing. Keep the old **Runtime** separate. Back up any progress already in the destination first.
+**From 3.5 or RC3** — Extract 4.7 into a fresh folder and build from your original disc. Close both launchers. Back up your old **Player** folder, then copy it next to the new launcher before playing. Keep the old **Runtime** separate. Back up any progress already in the destination first.
 
 The launcher stores the game in **Runtime** and your profile in **Player**, both beside **Hunter-Rebirth.exe**. This includes saves, settings, outfits, bindings, virtual Xbox storage, checkpoints, logs and reports. The installer checks free space on the destination drive.
 
 **To switch PCs or drives**, close the game and launcher, copy the entire folder, then run **Hunter-Rebirth.exe** at the destination. Choose **Verify files** to check the copy. Once built, the game needs neither the ISO nor the compiler to play. Each PC still needs the Windows runtime prerequisites above. Use NTFS or exFAT and keep the drive connected during play.
 
-**Upgrading from RC2?** Build in a fresh folder. 3.5 leaves your AppData installation untouched. Before the first play, close both launchers and copy the contents of `%LOCALAPPDATA%\Hunter Rebirth\local-player` into `Player` beside the new launcher. Back up existing saves first. Profiles do not merge automatically.
+**Upgrading from RC2?** Build in a fresh folder. 4.7 leaves your AppData installation untouched. Before the first play, close both launchers and copy the contents of `%LOCALAPPDATA%\Hunter Rebirth\local-player` into `Player` beside the new launcher. Back up existing saves first. Profiles do not merge automatically.
 
 Share the clean release ZIP. Your populated Runtime and Player folders contain game files and personal data.
 
@@ -128,12 +138,19 @@ Share the clean release ZIP. Your populated Runtime and Player folders contain g
 - Live 0–150% controls for music, dialogue, ambience, effects and enemies, footsteps, reloads, swings and gunfire. Optional Night mix.
 - Restored two missing Meat footstep samples in Meal Hall and a Teddy sound in Church from disc data.
 
+## Host checkpoints
+
+With everyone alive on solid ground, press **F7** in the host game window. Look for **Party saved**. Press **F12** during play to restore positions, health, conviction and shared lives. Leave both keys free of custom bindings. This works in local, LAN and internet games.
+
+The mark lasts until the host closes the game or replaces it. Objectives, enemies, keys, XP and pickups keep their current state. During a locked boss fight the party recovers inside the arena. If an objective failure returns you to the main menu, keep the host game open. Reload the same level with the same hunters and human player count. Repeat any required triggers, collect keys and press **F12** when everyone is alive. A level reload uses the newly loaded equipment.
+
 ## Quick controls
 
 | Action | Input |
 | --- | --- |
 | Co-op menu | F1, Xbox Y or PlayStation Triangle at the main menu. |
 | Regroup living AI | V or left-stick click during gameplay. |
+| Mark or restore a host checkpoint | F7 to mark, F12 to restore. |
 | Network stats | F3 during a session. |
 | Weapon and Edge wheel | Hold RB, R1 or R, aim with the right stick, then release. On keyboard, hold G, tap arrows and release G. |
 | Wardrobe | Press F2 at character select. Use up/down to choose a hunter and left/right to preview outfits. |
@@ -148,7 +165,7 @@ Built by **Slingblade1170** using DirectXbox. Third-party notices are in the dow
 
 ## Runtime source and credits
 
-The [3.5 release](https://github.com/slingblade1170/Hunter-Rebirth/releases/tag/v3.5) includes **Hunter-Rebirth-3.5-Runtime-Source.zip** for developers. It contains the DirectXbox engine source, build instructions and third-party notices. Rebirth-specific runtime changes and build scripts are in the Windows download's `Builder.zip`. DirectXbox is distributed under GPL-3.0, with individual third-party components under their own licenses.
+The [4.7 release](https://github.com/slingblade1170/Hunter-Rebirth/releases/tag/v4.7) includes **Hunter-Rebirth-4.7-Runtime-Source.zip** for developers. It contains the DirectXbox engine source, build instructions and third-party notices. Rebirth-specific runtime changes and build scripts are in the Windows download's `Builder.zip`. DirectXbox is distributed under GPL-3.0, with individual third-party components under their own licenses.
 
 The builder uses Gyan's FFmpeg 9.0.2 full Windows build for local texture processing. [FFmpeg source at the build's recorded revision](https://github.com/FFmpeg/FFmpeg/tree/946fcce07b) and [Gyan's build information](https://www.gyan.dev/ffmpeg/builds/) are available separately. See `FFmpeg-build-info.txt` in the runtime source archive for configuration details.
 

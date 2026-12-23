@@ -1,8 +1,12 @@
 HUNTER: THE RECKONING REBIRTH
-Windows x64  |  Direct Play 3.5  |  Slingblade1170
+Windows x64  |  Direct Play 4.7  |  Slingblade1170
 
-3.5 keeps the installed game and your player profile beside the launcher.
+4.7 keeps the installed game and your player profile beside the launcher.
 Your original Xbox disc image stays unchanged.
+
+Host rescue point    F7 to mark and F12 to restore during play.
+Read Changes since Direct Play 3.5 below for limits and recovery steps.
+Use 4.7 on every PC in a network session.
 
 BEFORE YOU START
 
@@ -18,7 +22,7 @@ BEFORE YOU START
 
 FIRST LAUNCH
 
-1. Extract Hunter-Rebirth-3.5-Portable-Windows-x64.zip to its own folder.
+1. Extract Hunter-Rebirth-4.7-Portable-Windows-x64.zip to its own folder.
    Leave Builder.zip compressed beside Hunter-Rebirth.exe, Licenses and
    this guide. Run Hunter-Rebirth.exe from the extracted folder.
 
@@ -57,19 +61,19 @@ until both the game and launcher have closed.
 Back up Player before replacing files. Never send your populated Runtime
 or Player folder to testers. Share the clean release ZIP instead.
 
-BRINGING OVER RC3 SAVES
+BRINGING OVER 3.5 OR RC3 SAVES
 
-Build 3.5 in a fresh folder using your original disc. Close both launchers.
+Build 4.7 in a fresh folder using your original disc. Close both launchers.
 Back up the old Player folder and copy it beside the new launcher before
 the first play. Keep the old Runtime separate. Back up any destination
 profile first. Profiles cannot be merged automatically.
 
 BRINGING OVER RC2 SAVES
 
-3.5 leaves existing RC2 installations and profiles alone. Build 3.5 from
+4.7 leaves existing RC2 installations and profiles alone. Build 4.7 from
 your clean disc in a new folder. Before your first play, close both
 launchers and copy the contents of the following RC2 folder into Player
-beside the 3.5 launcher. Make the Player folder if it does not exist.
+beside the 4.7 launcher. Make the Player folder if it does not exist.
 
   %LOCALAPPDATA%\Hunter Rebirth\local-player
 
@@ -81,7 +85,7 @@ and keep the two profiles separate. There is no automatic save merge.
 
 PLAY WITH FRIENDS
 
-Each PC needs its own working 3.5 installation. The host runs one game,
+Each PC needs its own working 4.7 installation. The host runs one game,
 streams the picture and audio to guests, and receives their controls.
 Everyone sees the same enemies, camera and cutscenes. The host picks the
 save, handles story prompts and keeps the campaign progress. Online play
@@ -145,7 +149,98 @@ CONNECTION AND PICTURE QUALITY
    yourself when you no longer need it.
 
 
-CHANGELOG SINCE RC3
+CHANGES SINCE DIRECT PLAY 3.5
+
+4.7 / SEWERS 3, BOSS SCENES AND GUEST VIDEO
+
+- Invisible enemies and allies. Increased the number of characters the
+  game can track in Sewers 3, Sewers 2, Catacombs, Death Row, Graveyard,
+  Hospital 2 and City Streets. This targets invisible spiders and
+  flamethrower enemies, missed hits and AI hunters returning from death
+  with only their weapons visible.
+- Final boss scenes. Restored gun attachments after the opening frames
+  of the late boss sequences, corrected Martyr's left and right pistols
+  and kept cinematic weapons visible over a wider range of camera
+  angles.
+- LAN and internet video. The host spreads packets across recovery
+  groups to handle bursts of packet loss. When a frame cannot be
+  recovered, the guest holds the last complete image and requests a
+  fresh frame. You may see a brief pause while the stream catches up.
+
+4.5-4.6 / SCENERY AND REGROUP
+
+- Hospital 1, Hospital 2 and the Morgue show walls, floors and furniture
+  earlier as the camera approaches a doorway. The visibility pass also
+  covers 27 more maps, including the sewers, mansion and attic. Distant
+  rooms may still clip when the party spreads out.
+- AI hunters prioritize enemies they can reach in melee. Tap V or click
+  the left stick to regroup. New rescue attempts wait until the call
+  ends, and allies can defend themselves on the way back.
+- Added checks for missing hunter data when the party changes.
+
+4.3-4.4 / CAMERA, CHECKPOINTS AND STABILITY
+
+- Wide and Far give human players more room to separate. For maximum
+  space, choose Graphics / FPS > Camera view > Far and leave Co-op
+  camera on. Scripted sequences and locked arenas can still constrain
+  movement.
+- Judge steps toward enemies when facing the wrong way and closes in
+  with his sword if he cannot line up a crossbow shot. Stuck teammates
+  try to follow a recent stretch of a human player's route.
+- The hospital roof draws scenery sooner. Fixed a host cleanup crash and
+  added checks when PC Settings closes or changes screens.
+- A host checkpoint survives a failed objective that sends the party
+  back to the main menu. Keep the host game open, reload the marked
+  level with the same hunters and human player count, and press F12 once
+  everyone is alive. Avoid pressing F7 again first.
+
+4.2 / SHARED LIVES AND RESCUE CONTROLS
+
+- All human players, including guests, can spend a shared life to
+  respawn. With no AI standing, automatic respawn uses an available life
+  after three seconds of gameplay. A living AI gets up to eight seconds
+  to attempt a free rescue. A rescue can still work at zero lives.
+- F7 marks one spot for the party when all hunters are alive on solid
+  ground. F12 restores the party's positions, health, conviction and
+  shared lives. Both keys are host-only and work in local, LAN and
+  internet play.
+- The mark lasts until the host exits or replaces it. Enemy damage,
+  objectives, pickups, XP, doors and keys stay as they are. A locked
+  boss fight keeps the party inside the arena. In the same level, the
+  mark can restore ammo for pickup weapons still carried. After
+  reloading, collect required keys and repeat any necessary triggers
+  before restoring. Weapons and ammo come from the reloaded level.
+- Restored the lion statue's original texture in both mansion interiors.
+
+4.0-4.1 / AI TEAMMATES AND EQUIPMENT
+
+- AI teammates > Off leaves unused character slots empty. Only humans
+  can collect dropped keys. AI hunters can fire and reload pickup guns,
+  switch back when empty and avoid using rockets at close range.
+- AI hunters get 25% more health and conviction. Changing control
+  preserves the percentage left, and repeated loads do not stack the
+  bonus.
+- A guest keeps their seat until the host confirms a disconnect.
+  Corrected the shotgun wheel entry and cleared stale damage indicators
+  after a respawn or control change.
+
+3.6-3.9 / PROGRESSION, COMBAT AND MENUS
+
+- Preserved campaign progress when hunters drop out and prevented
+  negative life credits from breaking saves. Character Stats now shows
+  level, progress, Strength and Accuracy. Gold bonuses are already
+  included.
+- Human players can move through AI teammates. Updated attack timing and
+  regroup behavior, and added recovery for ordinary zombies stuck in a
+  damage-immune state.
+- Added HD pause art and four updated hunter portraits. Enabled a wider
+  gameplay camera, kept guest video at 16:9 and disabled the idle main-
+  menu movie.
+- The host can skip a video frame when the queue is full. Session logs
+  include gameplay and rendering timing to help diagnose stalls.
+
+
+EARLIER CHANGES IN DIRECT PLAY 3.5
 
 - Direct Play adds built-in LAN discovery and private internet invites. One
    host runs the campaign and shares video and audio. Guests send controls.
@@ -166,11 +261,11 @@ CHANGELOG SINCE RC3
    original rules at the next load or level start. The host controls this
    setting.
 - Ultrawide and camera add automatic aspect detection up to 32:9, manual
-   aspect options and Original, Wide (+8%, default) and Far (+14%) camera
+   aspect options and Original, Wide (default) and Far camera
    views. Guest streams stay 16:9. Texture cache moved to Graphics / FPS.
 - Subtitles and menus retime the opening narration and campaign dialogue
    cues across nine campaign files. Quit Game now exits to desktop from the
-   main menu. The launcher's Online & controls button opens the updated
+   main menu. The launcher's Upgrades & controls button opens the updated
    guide.
 
 
@@ -204,6 +299,7 @@ Default keyboard and mouse controls
   Wardrobe at character select  F2
   Co-op at main menu            F1 / Y / Triangle
   Regroup living AI             V / left-stick click
+  Host checkpoint               F7 to mark, F12 to restore
   Network stats                 F3 during a session
   Save recent AI activity       F8 during gameplay
 
