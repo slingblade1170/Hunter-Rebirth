@@ -1,5 +1,33 @@
 # Hunter Rebirth changelog
 
+## 5.1 Preview · December 27, 2026
+
+The [5.1 launcher](https://github.com/slingblade1170/Hunter-Rebirth/releases/tag/v5.1-preview) builds both 5.1 Preview and Direct Play 4.7 from your own US Xbox game. The 5.1 button uses **Sandbox Player**. The 4.7 button uses **Player**. [See the upgrade steps](README.md#portable-saves-and-upgrades) before bringing over a campaign.
+
+### Cheats and campaign options
+
+Press **F2** at the title or pause screen, or open **PC Settings → Cheats / New Game+**. Controller shortcuts are **X** on Xbox, **Square** on PlayStation and **Y** on Switch. At character selection, F2 still opens Wardrobe. Hunter highlights moved to the graphics settings.
+
+- **Hunters** adds God mode, infinite Conviction, unlimited shared lives, instant revival, and independent movement and attack speed settings from 100% to 200%.
+- **Arsenal** adds infinite ammo, rapid fire, unlimited durability for the chainsaw, all weapons, all powers, max XP and stats, and one-hit kills. The weapon grant fills pickup slots and keeps variants you already own.
+- **World** adds freezing, a switch for enemy spawns, enemy health from 50% to 400%, super knockback, big heads, slow motion and a command to bring living teammates to the host.
+- **Campaign** lets you start directly on any of 30 levels or start New Game+ with each played hunter’s XP, rank and Edge awards from the latest eligible save. New Game+ sets a minimum of double enemy health. A completed campaign is optional. Level select applies only to a new campaign.
+- Settings start off each launch. **Disable all cheats** resets switches and multipliers. Granted progression and equipment can stay in the current run and its saves. Turn off Freeze enemies and Stop enemy spawns before required encounters.
+
+### Native LAN and internet co-op
+
+This release includes the 5.0 Native Preview work and the 5.1 synchronization fixes.
+
+- **F1** at the title opens co-op. Left or right switches between Native and Stream. Native uses each PC’s local graphics and audio. Stream sends the host’s picture and audio to guests.
+- The host determines inputs, timing, random seed, AI, life settings and cheat choices. Guests apply ordered steps, recover missing inputs and reconcile hunter and enemy state against host updates. The network version check blocks incompatible Native builds.
+- Fixed a disconnect when one peer killed an enemy that was still alive on the other. Guest damage processing now applies the host’s accepted health result before deciding whether the target died. Health updates preserve extra co-op HP. A missed nonfatal contact can correct health without a second knockback.
+- **F3** shows simulation rate, round-trip time, queued ticks and bandwidth. Each PC keeps its own resolution and texture settings.
+- Native currently requires **New Game**. There is no joining in progress, save transfer, Quick Resume or F7/F12 rescue in Native. If someone leaves or the simulations stay out of sync, restart all copies and create a new party. Use Stream to continue a host save.
+
+### Testing notes
+
+The final two-instance opening test on one PC matched all four hunters across 467 recorded positions after correction, with no sampled enemy death disagreement. Both instances had a median 60 FPS at 1080p. Brief state differences were recorded in testing. Earlier runs also showed graphics stalls with test capture enabled. The last run passed with capture off. Simulated internet delay and local UDP tests do not cover real home routers, separate networks, or a full campaign. [Report a problem](https://github.com/slingblade1170/Hunter-Rebirth/issues) with your mode, level and active options.
+
 ## Direct Play 4.7 · December 23, 2026
 
 This Windows prerelease includes all changes since the last public build, [3.5](https://github.com/slingblade1170/Hunter-Rebirth/releases/tag/v3.5). Update every PC before starting a network session.

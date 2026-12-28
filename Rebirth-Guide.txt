@@ -1,272 +1,255 @@
 HUNTER: THE RECKONING REBIRTH
-Windows x64  |  Direct Play 4.7  |  Slingblade1170
+Windows x64  |  5.1 Preview and Direct Play 4.7  |  Slingblade1170
 
-4.7 keeps the installed game and your player profile beside the launcher.
-Your original Xbox disc image stays unchanged.
+Choose Play 5.1 Preview for native co-op, cheats and New Game+.
+Choose Play 4.7 to keep playing a campaign from an earlier version.
 
-Host rescue point    F7 to mark and F12 to restore during play.
-Read Changes since Direct Play 3.5 below for limits and recovery steps.
-Use 4.7 on every PC in a network session.
+Both versions support solo play, couch co-op and private LAN or internet
+games. For online play, match versions on every PC. Native requires New
+Game. Choose Stream to continue a host save online.
+
+The launcher builds both versions from your US original Xbox copy of
+Hunter: The Reckoning. Your disc image stays unchanged. Other regions
+and Redeemer are unsupported.
+
 
 BEFORE YOU START
 
-  - Windows 10 or 11 x64, Direct3D 11 GPU, .NET Framework 4.8 and the
-    Visual C++ x64 runtime on each PC.
-  - Allow 12 GB free on the drive containing the launcher. A short,
-    writable path such as D:\Rebirth is best. Use NTFS or exFAT.
-  - For building or repairing, install Microsoft Visual Studio Build
-    Tools with Desktop development with C++, MSVC x64 and a Windows
-    10 or 11 SDK. The builder includes Python and FFmpeg.
-  - Use an unmodified US copy of Hunter: The Reckoning for the original
-    Xbox. Redeemer and other regions are unsupported.
+Use Windows 10 or 11 x64 and a Direct3D 11 graphics card. Leave at least
+12 GB free on the launcher drive plus room for your disc and Microsoft
+tools. A short, writable path such as D:\Rebirth is best. Use NTFS or
+exFAT and keep the drive connected while playing.
+
+On each PC, check that you have these Microsoft runtimes.
+
+  .NET Framework 4.8 Runtime or a compatible later 4.x runtime
+  https://dotnet.microsoft.com/en-us/download/dotnet-framework/net48
+
+  Visual C++ Redistributable for x64
+  https://aka.ms/vc14/vc_redist.x64.exe
+
+For the first build or repairs, install the following tools.
+
+  Microsoft Visual Studio 2022 Build Tools
+  https://aka.ms/vs/17/release/vs_buildtools.exe
+
+1. Start the installer. If you already have Visual Studio or Build Tools,
+   open Visual Studio Installer and choose Modify for your installation.
+2. Select the Desktop development with C++ workload. Check that MSVC
+   C++ x64/x86 tools and a Windows 10 or 11 SDK are selected.
+3. Install the selected components. Restart Windows if prompted. Reopen
+   Hunter-Rebirth.exe and try again.
+
+The Visual C++ Redistributable by itself cannot compile the game.
+The builder includes Python and FFmpeg.
+
 
 FIRST LAUNCH
 
-1. Extract Hunter-Rebirth-4.7-Portable-Windows-x64.zip to its own folder.
-   Leave Builder.zip compressed beside Hunter-Rebirth.exe, Licenses and
-   this guide. Run Hunter-Rebirth.exe from the extracted folder.
-
-2. Select Choose disc image for an uncompressed ISO or XISO containing
-   Xbox game data. Alternatively select Choose game folder and choose
-   the directory containing default.xbe, scratchimg.bin and Media.
-
-3. Allow several minutes for the first build. The launcher verifies
-   the original files, translates the Xbox executable, creates the HD
-   packs, updates the local game files and compiles the Windows version.
-   Compilation may take several minutes. Keep the source
-   connected until you see Play Rebirth.
-
-4. Click Play Rebirth. Start the same launcher for later sessions.
-   The original ISO can be disconnected after a successful install.
-
+1. Extract Hunter-Rebirth-5.1-Portable-Windows-x64.zip into a fresh folder.
+   Keep Builder.zip compressed beside Hunter-Rebirth.exe, Licenses and
+   this guide. GitHub's automatic source archives omit the launcher.
+2. Start Hunter-Rebirth.exe. Use Choose disc image for a clean,
+   uncompressed ISO or XISO. Use Choose game folder for an extracted
+   copy and pick the directory containing default.xbe, scratchimg.bin
+   and Media.
+3. Allow several minutes for setup to check your files, translate the
+   Xbox game, create HD packs, apply the updates and compile both games.
+   Keep your source connected until setup finishes. You can disconnect
+   the disc image after a successful build.
+4. If you have an existing save, follow Portable saves and upgrades below
+   before playing. Otherwise choose Play 5.1 Preview or Play 4.7.
 5. Open Options / PC Settings to adjust graphics, audio, AI and controls.
-   Relaunch after changing resolution, fullscreen, AI teammates or the
-   first controller's player assignment.
+   Restart after changing resolution, fullscreen, AI teammates or the
+   first controller's player assignment. Use the same launcher next time.
 
 
-MOVING REBIRTH
+PORTABLE SAVES AND UPGRADES
 
-Close the game and launcher before copying. Move the whole extracted
-folder with Runtime and Player intact. Start Hunter-Rebirth.exe from
-the new location. Use Verify files to check the copy. After a successful
-build, play without rebuilding from the ISO. Keep the drive connected
-until both the game and launcher have closed.
+The launcher buttons 4.7 saves and 5.1 preview saves open the matching
+profiles. Guide & controls opens this guide.
 
-  Runtime   Windows game, patched game data, generated HD packs and
-            build.log. Keep current.txt and its installation together.
-  Player    Saves, virtual Xbox storage, settings, bindings, wardrobe,
-            checkpoints, logs and AI reports. Created on first play
-            or when you use Open player folder.
+Three folders sit beside Hunter-Rebirth.exe.
 
-Back up Player before replacing files. Never send your populated Runtime
-or Player folder to testers. Share the clean release ZIP instead.
+  Runtime         Installed game data, generated HD packs and build.log.
+                  Keep current.txt with the installation.
+  Player          Direct Play 4.7 saves, settings, controls and logs.
+  Sandbox Player  Separate 5.1 Preview saves, settings, controls and logs.
 
-BRINGING OVER 3.5 OR RC3 SAVES
+From 4.7, 3.5 or RC3
 
-Build 4.7 in a fresh folder using your original disc. Close both launchers.
-Back up the old Player folder and copy it beside the new launcher before
-the first play. Keep the old Runtime separate. Back up any destination
-profile first. Profiles cannot be merged automatically.
+Build in a new folder. Close both games and launchers. Back up the old
+Player folder, then copy that folder beside the new Hunter-Rebirth.exe.
+Leave the old Runtime folder behind. Launch Play 4.7 to check your saves.
+Keep the backup until you have checked the new installation.
 
-BRINGING OVER RC2 SAVES
+From RC2
 
-4.7 leaves existing RC2 installations and profiles alone. Build 4.7 from
-your clean disc in a new folder. Before your first play, close both
-launchers and copy the contents of the following RC2 folder into Player
-beside the 4.7 launcher. Make the Player folder if it does not exist.
+Copy the contents of this folder to Player beside the new launcher.
 
   %LOCALAPPDATA%\Hunter Rebirth\local-player
 
-Copy the contents directly. You should see Player\hdd, with no extra
-local-player folder inside Player. Keep your RC2 backup until you have
-checked your saves. If Player already has progress, back it up first
-and keep the two profiles separate. There is no automatic save merge.
+Check that Player\hdd exists without another folder in between.
+Your old installation stays where it was.
+
+If the destination already contains saves, back up both profiles first.
+Profiles do not merge automatically. New Game+ can read earned progression
+without changing the original campaign. When both profiles contain saves,
+the latest eligible slot can come from either one.
+
+Moving to another drive or PC
+
+Close the game and launcher. Copy the entire folder with Runtime, Player
+and Sandbox Player intact. Run Hunter-Rebirth.exe at the new location and
+choose Verify files. Each destination needs the Windows runtimes above.
+Once built, the game can run without the disc image or compiler.
+Share the clean release ZIP only. Your installed folder contains game
+files, saves and personal data.
 
 
 PLAY WITH FRIENDS
 
-Each PC needs its own working 4.7 installation. The host runs one game,
-streams the picture and audio to guests, and receives their controls.
-Everyone sees the same enemies, camera and cutscenes. The host picks the
-save, handles story prompts and keeps the campaign progress. Online play
-supports one player per PC, up to four hunters. There is no dedicated
-server, public lobby directory or separate streaming app.
+For solo or couch co-op, use the regular game menu. Network play supports
+one player per PC, with up to four hunters. Everyone needs their own
+working installation and the same version. No dedicated server, public
+lobby or extra streaming program is required.
 
-For solo or couch co-op, use the normal main menu. For a network game, open
-Co-op at the main menu with F1, Y on Xbox or Triangle on PlayStation.
+Choose a mode
 
-HOST OVER THE INTERNET
+Press F1, Xbox Y or PlayStation Triangle at the main menu. In 5.1, press
+left or right on the co-op home screen to switch between the two modes.
 
-1. Pick Host over internet > Automatic setup. Give the router a few
-   seconds. The game asks ipify for your public IPv4 address and tries to
-   open a temporary UDP port via UPnP or NAT-PMP.
-2. Select Copy internet invite and send the complete HR4/ invite privately
-   to your friends. It contains your address, port and party key. Keep it
-   out of streams, screenshots, logs and bug reports.
-3. Stay in the party screen until everyone has joined and selected Ready
-   up. Starting early locks out new guests.
+  Native / Preview
+    Each PC runs the game and renders graphics and audio locally. Set up
+    your graphics before joining. For a first test try the 60 FPS limit.
+    Choose New Game. Continue, Quick Resume, joining in progress, save
+    transfer and F7/F12 rescue are unavailable in Native.
 
-JOIN OVER THE INTERNET
+  Stream / Co-op
+    The host runs the game and sends video and audio to guests. Guests
+    send controls. The host chooses New Game, Continue or Quick Resume.
+    F7/F12 rescue works on the host. Play 4.7 uses this network mode.
+    Keep the same host and profile when continuing a campaign.
 
-1. Copy the complete invitation, then choose Co-op > Paste invite. Select
-   Ready up.
-2. The host selects Start session, then New Game, Continue or Quick Resume.
-   Guests watch while the host handles the menus.
-3. At character selection, press A, Cross or Use (default E) to join and
-   confirm your hunter. Use the same host next time to continue the
-   campaign.
+Connect on the same network
 
-PLAY ON A HOME NETWORK
+The host selects Host a home game. Guests choose Find a home game and
+select the host. If discovery fails, use Copy LAN invite and Paste invite.
+Avoid isolated guest Wi-Fi. LAN needs no internet lookup or forwarding.
 
-On a trusted network, the host chooses Host a home game. Guests choose Find
-a home game and select the host. If discovery fails, try Copy LAN invite
-and Paste invite. Ready up and start just as above. LAN play needs no
-internet lookup or router forwarding. Avoid isolated guest Wi-Fi.
+Connect over the internet
 
-CONNECTION AND PICTURE QUALITY
+1. Choose Host over internet > Automatic setup. The game asks ipify for
+   your public IPv4 address and tries to open a temporary UDP port using
+   UPnP or NAT-PMP.
+2. Choose Copy internet invite and send the full HR4/ invitation privately.
+   It includes your address, port and party key. Keep it out of recordings,
+   streams, screenshots, public posts and support logs.
+3. Each guest copies the entire invitation and chooses Paste invite. Stay
+   on the party screen until all guests are present and ready.
 
-- Connection closed - Make sure the host is still in the lobby. Ask for a
-   new invite if they reopened the party. The host can run Host over
-   internet > Check connection without requesting a port mapping. Only a
-   successful remote join confirms reachability.
-- Check forwarding - Allow the built game through Windows Firewall on the
-   appropriate network. If automatic setup fails, the host can manually
-   forward UDP 37240 to the host PC, copy their public IPv4 and select Use
-   copied public IPv4. Keep the firewall enabled. If the ISP uses carrier-
-   grade NAT or the house has two routers, try hosting from a different
-   connection with reachable public IPv4. There is no relay fallback.
-- Choppy stream - Before hosting, try Stream settings > 720p, Auto H.264
-   and Adaptive bitrate. Ethernet helps. The host can also choose 1080p or
-   1440p. Classic JPEG uses more bandwidth. Press F3 for network stats. The
-   host's upload is shared across guests.
-- Disconnected - Leave the game open for automatic recovery. A dropped seat
-   is reserved for two minutes and AI can cover it. If the guest game
-   crashed, relaunch on the same PC and Windows profile and paste the same
-   invite before the timeout. Leaving deliberately releases the seat.
-- Finished playing - Guests can leave with F1 or Start + Back. The host
-   returns to the main menu and selects F1 > Close party. The game asks the
-   router to remove temporary mappings. Remove any manual forwarding
-   yourself when you no longer need it.
+Start together
 
+Guests select Ready up. The host chooses Start session, then New Game
+for Native. In Stream the host can also continue a campaign. Guests join
+at character selection and confirm with A, Cross or Use (default E).
+The host handles story prompts.
 
-CHANGES SINCE DIRECT PLAY 3.5
+If you cannot connect
 
-4.7 / SEWERS 3, BOSS SCENES AND GUEST VIDEO
+  - Reopen the party and use a fresh invitation. Keep the host in the
+    party screen until everyone joins. Host over internet > Check
+    connection runs a check without requesting a port mapping.
+  - Allow the built game through Windows Firewall on the appropriate
+    network. Keep the firewall enabled. If automatic setup fails, the
+    host can forward UDP port 37240 to the host PC, copy their public
+    IPv4 address and select Use copied public IPv4.
+  - Carrier-grade NAT or two routers can block inbound connections.
+    Try another host with reachable public IPv4. There is no relay.
+    Only a successful remote join confirms reachability.
 
-- Invisible enemies and allies. Increased the number of characters the
-  game can track in Sewers 3, Sewers 2, Catacombs, Death Row, Graveyard,
-  Hospital 2 and City Streets. This targets invisible spiders and
-  flamethrower enemies, missed hits and AI hunters returning from death
-  with only their weapons visible.
-- Final boss scenes. Restored gun attachments after the opening frames
-  of the late boss sequences, corrected Martyr's left and right pistols
-  and kept cinematic weapons visible over a wider range of camera
-  angles.
-- LAN and internet video. The host spreads packets across recovery
-  groups to handle bursts of packet loss. When a frame cannot be
-  recovered, the guest holds the last complete image and requests a
-  fresh frame. You may see a brief pause while the stream catches up.
+During play
 
-4.5-4.6 / SCENERY AND REGROUP
-
-- Hospital 1, Hospital 2 and the Morgue show walls, floors and furniture
-  earlier as the camera approaches a doorway. The visibility pass also
-  covers 27 more maps, including the sewers, mansion and attic. Distant
-  rooms may still clip when the party spreads out.
-- AI hunters prioritize enemies they can reach in melee. Tap V or click
-  the left stick to regroup. New rescue attempts wait until the call
-  ends, and allies can defend themselves on the way back.
-- Added checks for missing hunter data when the party changes.
-
-4.3-4.4 / CAMERA, CHECKPOINTS AND STABILITY
-
-- Wide and Far give human players more room to separate. For maximum
-  space, choose Graphics / FPS > Camera view > Far and leave Co-op
-  camera on. Scripted sequences and locked arenas can still constrain
-  movement.
-- Judge steps toward enemies when facing the wrong way and closes in
-  with his sword if he cannot line up a crossbow shot. Stuck teammates
-  try to follow a recent stretch of a human player's route.
-- The hospital roof draws scenery sooner. Fixed a host cleanup crash and
-  added checks when PC Settings closes or changes screens.
-- A host checkpoint survives a failed objective that sends the party
-  back to the main menu. Keep the host game open, reload the marked
-  level with the same hunters and human player count, and press F12 once
-  everyone is alive. Avoid pressing F7 again first.
-
-4.2 / SHARED LIVES AND RESCUE CONTROLS
-
-- All human players, including guests, can spend a shared life to
-  respawn. With no AI standing, automatic respawn uses an available life
-  after three seconds of gameplay. A living AI gets up to eight seconds
-  to attempt a free rescue. A rescue can still work at zero lives.
-- F7 marks one spot for the party when all hunters are alive on solid
-  ground. F12 restores the party's positions, health, conviction and
-  shared lives. Both keys are host-only and work in local, LAN and
-  internet play.
-- The mark lasts until the host exits or replaces it. Enemy damage,
-  objectives, pickups, XP, doors and keys stay as they are. A locked
-  boss fight keeps the party inside the arena. In the same level, the
-  mark can restore ammo for pickup weapons still carried. After
-  reloading, collect required keys and repeat any necessary triggers
-  before restoring. Weapons and ammo come from the reloaded level.
-- Restored the lion statue's original texture in both mansion interiors.
-
-4.0-4.1 / AI TEAMMATES AND EQUIPMENT
-
-- AI teammates > Off leaves unused character slots empty. Only humans
-  can collect dropped keys. AI hunters can fire and reload pickup guns,
-  switch back when empty and avoid using rockets at close range.
-- AI hunters get 25% more health and conviction. Changing control
-  preserves the percentage left, and repeated loads do not stack the
-  bonus.
-- A guest keeps their seat until the host confirms a disconnect.
-  Corrected the shotgun wheel entry and cleared stale damage indicators
-  after a respawn or control change.
-
-3.6-3.9 / PROGRESSION, COMBAT AND MENUS
-
-- Preserved campaign progress when hunters drop out and prevented
-  negative life credits from breaking saves. Character Stats now shows
-  level, progress, Strength and Accuracy. Gold bonuses are already
-  included.
-- Human players can move through AI teammates. Updated attack timing and
-  regroup behavior, and added recovery for ordinary zombies stuck in a
-  damage-immune state.
-- Added HD pause art and four updated hunter portraits. Enabled a wider
-  gameplay camera, kept guest video at 16:9 and disabled the idle main-
-  menu movie.
-- The host can skip a video frame when the queue is full. Session logs
-  include gameplay and rendering timing to help diagnose stalls.
+  - F3 shows network statistics. Native shows simulation rate, round-trip
+    time, queued ticks and bandwidth. A slow PC or a level load can hold
+    up the party. A player leaving or a lasting mismatch ends a Native
+    session. Restart every copy and create a fresh party. Try Stream if
+    problems recur.
+  - For choppy Stream video, try Stream settings > 720p with Auto H.264
+    and Adaptive bitrate before hosting. A wired connection helps.
+    The host can also choose 1080p or 1440p. Classic JPEG uses more
+    bandwidth. Upload capacity is shared across guests.
+  - In Stream, leave the game open for automatic recovery. Dropped seats
+    are reserved for two minutes and AI can cover them. After a guest
+    crash, reopen on the same PC and Windows profile and paste the same
+    invite before the timeout. Leaving deliberately releases the seat.
+  - Guests can leave with F1 or Start + Back. The host can return to the
+    main menu and choose F1 > Close party. The game asks the router to
+    remove temporary mappings. Remove any manual forwarding when done.
 
 
-EARLIER CHANGES IN DIRECT PLAY 3.5
+CHEATS AND NEW GAME+ IN 5.1
 
-- Direct Play adds built-in LAN discovery and private internet invites. One
-   host runs the campaign and shares video and audio. Guests send controls.
-   Couch co-op and solo play still work offline.
-- Connection tools add automatic IPv4 lookup and temporary router
-   forwarding, a manual option, diagnostics, two-minute seat recovery,
-   adaptive H.264 and F3 network stats.
-- Regroup calls living AI teammates to your hunter. Tap V or click the left
-   stick. A call briefly interrupts rescues. Teammates react faster,
-   protect nearby players and switch targets when blocked.
-- Respawn fixes let a returning hunter regroup before everyone is back.
-   Connected guests keep their seats while down. AI rescuers avoid picking
-   up dropped equipment, and equipment checks prevent a returning hunter
-   from using another hunter's gear.
-- Minimum 3 lives is on by default under PC Settings. Loading a save or
-   starting a level raises the shared pool to three if needed. Earned lives
-   above three stay intact. Deaths still cost lives. Switch it off for the
-   original rules at the next load or level start. The host controls this
-   setting.
-- Ultrawide and camera add automatic aspect detection up to 32:9, manual
-   aspect options and Original, Wide (default) and Far camera
-   views. Guest streams stay 16:9. Texture cache moved to Graphics / FPS.
-- Subtitles and menus retime the opening narration and campaign dialogue
-   cues across nine campaign files. Quit Game now exits to desktop from the
-   main menu. The launcher's Upgrades & controls button opens the updated
-   guide.
+At the title or pause menu, press F2, Xbox X, PlayStation Square or
+Switch Y. PC Settings > Cheats / New Game+ opens the same menu.
+F2 still opens Wardrobe at character selection. Hunter highlights moved
+to the graphics settings.
+
+Use the arrow keys or D-pad to pick a section. Press Enter or the bottom
+face button to select. Left and right adjust a value. Esc or the right
+face button goes back. Press the opening shortcut again to close.
+In a network game the host sets the rules for the whole party.
+
+  Hunters
+    God mode, infinite Conviction, unlimited shared lives, instant
+    revival and separate movement and attack speeds from 100% to 200%.
+
+  Arsenal
+    Infinite ammo, rapid fire, unlimited durability for the chainsaw,
+    all weapons, unlock all powers, max XP and stats, and one-hit kills.
+    Weapon grants fill pickup slots and keep owned variants.
+
+  World
+    Freeze enemies, stop enemy spawns, enemy health from 50% to 400%,
+    super knockback, big heads, slow motion and regroup at host.
+
+  Campaign
+    At the title, pick Starting level or New Game+ and close the menu.
+    Choose New Game. You can use only one campaign option at a time.
+
+    Starting level jumps straight to one of 30 maps. It skips earlier
+    events and their rewards. Choose Default for the full opening.
+
+    New Game+ reads XP, rank and Edge awards for played hunters from the
+    newest eligible save with earned XP. Enemies get at least twice
+    their usual health. You do not need to finish the entire campaign
+    first. Check the source level shown in the menu. Restart the preview
+    to refresh the import after making a new save.
+
+Every launch starts with cheats off. Disable all cheats resets switches
+and multipliers. Weapons, powers and XP you granted can remain in the
+current run and its saves. To play a fresh unmodified run, disable all
+cheats and start a new game.
+
+Turn off Freeze enemies and Stop enemy spawns before required waves,
+escorts or boss fights. Both can stall objectives. God mode protects
+against combat damage. Objectives can still fail. Instant revival needs
+a surviving hunter. Regroup at host brings living teammates to the host
+on the next gameplay update while the host is alive.
+
+
+HOST RESCUE POINTS IN LOCAL PLAY AND STREAM
+
+When all hunters are alive on solid ground, press F7 on the host. Look
+for Party saved. F12 restores positions, health, Conviction and shared
+lives. Keep both keys free from other bindings. The mark lasts until the
+host closes the game or replaces it. It leaves current objectives, keys,
+enemy damage, pickups and XP in place. Boss arenas keep the party inside.
+
+If an objective failure sends you to the menu, keep the game open and
+reload the same level with the same hunters and human player count.
+Repeat necessary triggers and collect keys. Press F12 when all hunters
+are alive. The reloaded level supplies your weapons and ammunition.
 
 
 LOCAL PLAY AND CONTROLS
@@ -296,10 +279,11 @@ Default keyboard and mouse controls
   Cycle Edge / taunt            F / T
   Weapon and Edge wheel         Hold G, tap arrows, release G
   Start or pause / back         Enter / Tab
+  Cheats at title or pause      F2 in 5.1
   Wardrobe at character select  F2
   Co-op at main menu            F1 / Y / Triangle
   Regroup living AI             V / left-stick click
-  Host checkpoint               F7 to mark, F12 to restore
+  Local or Stream host rescue   F7 to mark, F12 to restore
   Network stats                 F3 during a session
   Save recent AI activity       F8 during gameplay
 
@@ -369,20 +353,143 @@ Audio
 
 FILES AND TROUBLESHOOTING
 
-Verify files checks the installed game and the builder. A repair needs
-the original disc data and additional free space. The launcher activates
-the replacement after verification. Previous installations stay on disk.
+Choose Verify files after moving the installation. Repairs need your
+original game data and additional free space. For setup errors read
+Runtime\build.log. Use a short, writable path outside Program Files.
+Replace a damaged Builder.zip from the matching clean release ZIP.
 
-If setup fails, check Runtime\build.log. Use a short, writable path
-outside Program Files. If a transfer damaged Builder.zip, replace it
-with the copy supplied with this version of Hunter-Rebirth.exe.
+Native remains experimental. The team tested two game instances on one
+PC with simulated internet delay. A full campaign and separate-household
+test with this version are still pending. Brief differences in enemy
+positions, animation and hit reactions can occur.
 
-For an AI issue, press F8 soon after it happens. The reports folder
-contains up to 12 seconds of AI decisions and positions. For visual
-issues, record the map, nearest landmark, graphics settings and a
-screenshot. Session logs are in Player\logs. Remove personal paths, addresses and
-invite codes before posting reports.
+For AI issues, press F8 soon after a problem. The reports folder holds
+up to 12 seconds of activity. For visual issues, include the map, nearest
+landmark, graphics settings and a screenshot. For co-op issues, note
+each player's version, mode and active cheats. Copy the relevant logs
+from Player\logs or Sandbox Player\logs before restarting. Remove private
+paths, addresses and invitations. Never post the game or a player folder.
 
-This candidate uses the base PC renderer. External DLSS, ReShade and
-RenoDX components are separate. The launcher does not install them.
-See Licenses for DirectXbox and third-party notices.
+  https://github.com/slingblade1170/Hunter-Rebirth/issues
+
+The launcher excludes external DLSS, ReShade and RenoDX components.
+See Licenses for the DirectXbox and third-party notices.
+
+
+4.7 AND EARLIER RELEASE NOTES
+
+4.7 / SEWERS 3, BOSS SCENES AND GUEST VIDEO
+
+- Invisible enemies and allies. Increased the number of characters the
+  game can track in Sewers 3, Sewers 2, Catacombs, Death Row, Graveyard,
+  Hospital 2 and City Streets. This targets invisible spiders and
+  flamethrower enemies, missed hits and AI hunters returning from death
+  with only their weapons visible.
+- Final boss scenes. Restored gun attachments after the opening frames
+  of the late boss sequences, corrected Martyr's left and right pistols
+  and kept cinematic weapons visible over a wider range of camera
+  angles.
+- LAN and internet video. The host spreads packets across recovery
+  groups to handle bursts of packet loss. When a frame cannot be
+  recovered, the guest holds the last complete image and requests a
+  fresh frame. You may see a brief pause while the stream catches up.
+
+4.5-4.6 / SCENERY AND REGROUP
+
+- Hospital 1, Hospital 2 and the Morgue show walls, floors and furniture
+  earlier as the camera approaches a doorway. The visibility pass also
+  covers 27 more maps, including the sewers, mansion and attic. Distant
+  rooms may still clip when the party spreads out.
+- AI hunters prioritize enemies they can reach in melee. Tap V or click
+  the left stick to regroup. New rescue attempts wait until the call
+  ends, and allies can defend themselves on the way back.
+- Added checks for missing hunter data when the party changes.
+
+4.3-4.4 / CAMERA, CHECKPOINTS AND STABILITY
+
+- Wide and Far give human players more room to separate. For maximum
+  space, choose Graphics / FPS > Camera view > Far and leave Co-op
+  camera on. Scripted sequences and locked arenas can still constrain
+  movement.
+- Judge steps toward enemies when facing the wrong way and closes in
+  with his sword if he cannot line up a crossbow shot. Stuck teammates
+  try to follow a recent stretch of a human player's route.
+- The hospital roof draws scenery sooner. Fixed a host cleanup crash and
+  added checks when PC Settings closes or changes screens.
+- A host checkpoint survives a failed objective that sends the party
+  back to the main menu. Keep the host game open, reload the marked
+  level with the same hunters and human player count, and press F12 once
+  everyone is alive. Avoid pressing F7 again first.
+
+4.2 / SHARED LIVES AND RESCUE CONTROLS
+
+- All human players, including guests, can spend a shared life to
+  respawn. With no AI standing, automatic respawn uses an available life
+  after three seconds of gameplay. A living AI gets up to eight seconds
+  to attempt a free rescue. A rescue can still work at zero lives.
+- F7 marks one spot for the party when all hunters are alive on solid
+  ground. F12 restores the party's positions, health, conviction and
+  shared lives. Both keys work for the host in local play and Stream.
+  They are unavailable in Native co-op.
+- The mark lasts until the host exits or replaces it. Enemy damage,
+  objectives, pickups, XP, doors and keys stay as they are. A locked
+  boss fight keeps the party inside the arena. In the same level, the
+  mark can restore ammo for pickup weapons still carried. After
+  reloading, collect required keys and repeat any necessary triggers
+  before restoring. Weapons and ammo come from the reloaded level.
+- Restored the lion statue's original texture in both mansion interiors.
+
+4.0-4.1 / AI TEAMMATES AND EQUIPMENT
+
+- AI teammates > Off leaves unused character slots empty. Only humans
+  can collect dropped keys. AI hunters can fire and reload pickup guns,
+  switch back when empty and avoid using rockets at close range.
+- AI hunters get 25% more health and conviction. Changing control
+  preserves the percentage left, and repeated loads do not stack the
+  bonus.
+- A guest keeps their seat until the host confirms a disconnect.
+  Corrected the shotgun wheel entry and cleared stale damage indicators
+  after a respawn or control change.
+
+3.6-3.9 / PROGRESSION, COMBAT AND MENUS
+
+- Preserved campaign progress when hunters drop out and prevented
+  negative life credits from breaking saves. Character Stats now shows
+  level, progress, Strength and Accuracy. Gold bonuses are already
+  included.
+- Human players can move through AI teammates. Updated attack timing and
+  regroup behavior, and added recovery for ordinary zombies stuck in a
+  damage-immune state.
+- Added HD pause art and four updated hunter portraits. Enabled a wider
+  gameplay camera, kept guest video at 16:9 and disabled the idle main-
+  menu movie.
+- The host can skip a video frame when the queue is full. Session logs
+  include gameplay and rendering timing to help diagnose stalls.
+
+
+EARLIER CHANGES IN DIRECT PLAY 3.5
+
+- Direct Play adds built-in LAN discovery and private internet invites. One
+   host runs the campaign and shares video and audio. Guests send controls.
+   Couch co-op and solo play still work offline.
+- Connection tools add automatic IPv4 lookup and temporary router
+   forwarding, a manual option, diagnostics, two-minute seat recovery,
+   adaptive H.264 and F3 network stats.
+- Regroup calls living AI teammates to your hunter. Tap V or click the left
+   stick. A call briefly interrupts rescues. Teammates react faster,
+   protect nearby players and switch targets when blocked.
+- Respawn fixes let a returning hunter regroup before everyone is back.
+   Connected guests keep their seats while down. AI rescuers avoid picking
+   up dropped equipment, and equipment checks prevent a returning hunter
+   from using another hunter's gear.
+- Minimum 3 lives is on by default under PC Settings. Loading a save or
+   starting a level raises the shared pool to three if needed. Earned lives
+   above three stay intact. Deaths still cost lives. Switch it off for the
+   original rules at the next load or level start. The host controls this
+   setting.
+- Ultrawide and camera add automatic aspect detection up to 32:9, manual
+   aspect options and Original, Wide (default) and Far camera
+   views. Guest streams stay 16:9. Texture cache moved to Graphics / FPS.
+- Subtitles and menus retime the opening narration and campaign dialogue
+   cues across nine campaign files. Quit Game now exits to desktop from the
+   main menu.
